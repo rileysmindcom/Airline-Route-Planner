@@ -1,4 +1,4 @@
-# Progression 3 Analysis
+# Progression 3 - Analysis
 ### 1. DFS time complexity in terms of vertices V and edges E
 The Airline Route Planner uses Depth First Search to show that all reachable airports can determine whether one airport can reach another. DFS will recursively investigate any nearby airports. To avoid any recurrent research, a visited structure ensures that each airport is processed just once.
 
