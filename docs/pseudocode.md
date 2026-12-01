@@ -1,5 +1,5 @@
 # Progression 2 - Pseudocode
-## 1. Building the Weighted Graph
+## 1. Building the graph
 We create bidirectional flight connections by using a weighted adjacency list to creating the airport network
 ### Pseudocode
 ```cpp
@@ -30,7 +30,7 @@ BEGIN BuildGraph
 END BuildGraph
 ```
 
-## 2. Displaying Direct Flights
+## 2. Displaying direct flights
 The distances between each airport is connected directly to the chosen airport
 ### Pseudocode
 ```cpp
@@ -60,7 +60,7 @@ BEGIN DisplayDirectFlights
 END DisplayDirectFlights
 ```
 
-## 3. Recursive DFS – Checking Route Reachability
+## 3. Recursive DFS reachability
 By using Recursive Depth First Search can be used to determine whether the destination airport can be reached from a starting airport.
 ### Pseudocode
 ```
@@ -116,7 +116,7 @@ BEGIN CheckRoute
 END CheckRoute
 ```
 
-## 4. Recursive DFS – Displaying Reachable Airports
+## 4. Recursive display of reachable airports
 We show that all of the airports are accessible from a chosen beginning airport to avoid duplicating displays.
 ### Pseudocode
 ```cpp
