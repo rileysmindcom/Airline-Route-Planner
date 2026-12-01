@@ -1,4 +1,4 @@
-## Progression 1 – Design
+# Progression 1 – Design
 ### 1. Purpose and Behavior of the Route Planner
 The main purpose of the Airline Route Planner is to create a program that uses a weighted graph to depict an airline network. So users will be able to explore airports, seeing their direct flights, identifying the lowest travel distance between two airports, and assess whether the airport is reachable. There are at least 12 airports, and 18 direct flight connects that are used in the application. And, a positive distance expressed in miles for every direct flight. Every link will be bidirectional, which means that if the two airports are connected there will be a reverse connection. So until the user chooses the Exit option, the application should repeatedly show the menu.
 
