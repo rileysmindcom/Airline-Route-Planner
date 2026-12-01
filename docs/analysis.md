@@ -98,4 +98,4 @@ This means that the adjacency matrix would require:
 This results the space complexity as
 #### O(V^2)
 
-Because there are only around 25,000 direct connections the matrix would still need to reserve 100 million entries. Because its memory is based on the actual number of airports, and connections instead of all airport combinations. So I would go for the adjacency list. The big airline network where each airport will have direct connections to a smaller number of airports, which will make the adjacency list more useful.
+Because there are only around 25,000 direct connections the matrix would still need to reserve 100 million entries. Meaning its memory is based on the actual number of airports, and connections instead of all airport combinations. So I would go for the adjacency list. The big airline network where each airport will have direct connections to a smaller number of airports, which will make the adjacency list more useful.
