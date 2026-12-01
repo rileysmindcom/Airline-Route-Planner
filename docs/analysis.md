@@ -42,7 +42,7 @@ The program can analyze the current flight connections without having to examine
 
 Another way of using a conservative time complexity is the formula:
 ```
-O(V + E) log E)
+O((V + E) log E)
 ```
 This becomes useful for a simple graph.
 
