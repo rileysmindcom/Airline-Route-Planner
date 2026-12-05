@@ -3,7 +3,7 @@
 The goal for my project is to build a terminal Airline Route Planner that arranges airports, and their direct aircraft connections. I'll store the distances between the airports, and the airline network using weighted graphs, and adjacency lists. Then I'll apply Dijkstra's method for using the recursive Depth First Search for identifying reachable airports, and a priority queue to find the shortest flight paths. To create a structured program using my knowledge of algorithms, data structures, and time, and space complexity.
 
 ## Run the program
-```
+```cpp
 ./planner
 ```
 ## Airport Network Used
@@ -88,13 +88,13 @@ struct Flight
 This explains the direct flight's from one distance, and destination based on its index. In the graph, each flight is shown by a single weighted edge.
 
 ## Airport Lookup
-```
+```cpp
 unordered_map<string, int> airportIndex
 ```
 This is used to connect the graph index as an example of 0, to the airport code such as SAN. Which, can prevent the program from accessing an invalid graph position that enables it to locate the airport, and reject invalid codes. The functions *san* can work the same as *SAN* through uppercase.
 
 ## Min-Priority Queue, and Binary Heap
-```
+```cpp
 std::priority_queue
 ```
 Dijkstra's algorithm uses this method to choose the next airport with the least amount of distance.
@@ -110,7 +110,7 @@ This is used to explain all reachable airports to determine whether the route ex
 ### Base, and stopping condition
 Can return false when there are no unexplored neighbors or returns true if the current airport is the destination.
 This can mark the airports that have been visited through using a
-```
+```cpp
 vector<bool>
 ```
 Which, is a visited structure
