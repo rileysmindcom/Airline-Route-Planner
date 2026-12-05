@@ -7,8 +7,8 @@ The goal for my project is to build a terminal Airline Route Planner that arrang
 ./planner
 ```
 ## Airport Network Used
-```
 The program will contain 12 airports and 19 direct flight connections.
+```
 Code	              Airport
 SAN                San Diego
 LAX                Los Angeles
